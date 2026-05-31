@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Asset Inventory",
+  "type": "object",
+  "properties": {
+    "version": { "type": "string", "default": "1.0.0" },
+    "organization": { "type": "string" },
+    "last_updated": { "type": "string", "format": "date" },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "asset_id": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string", "enum": ["Hardware", "Software", "Data", "Service", "Network", "Personnel", "Facility"] },
+          "category": { "type": "string", "enum": ["Critical", "High", "Medium", "Low"] },
+          "owner": { "type": "string" },
+          "location": { "type": "string" },
+          "description": { "type": "string" },
+          "data_classification": { "type": "string", "enum": ["Public", "Internal", "Confidential", "Restricted"] },
+          "status": { "type": "string", "enum": ["Active", "Inactive", "Decommissioned"] }
+        },
+        "required": ["asset_id", "name", "type", "category", "owner", "status"]
+      }
+    }
+  },
+  "required": ["version", "organization", "last_updated", "assets"]
+}

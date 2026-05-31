@@ -1,0 +1,48 @@
+{
+  "profile_name": "Enterprise Target Profile",
+  "version": "2.0",
+  "organization": "Example Corp",
+  "date": "2024-06-01",
+  "profile_type": "Target",
+  "functions": {
+    "GOVERN": {
+      "GV.1": 4,
+      "GV.2": 4,
+      "GV.3": 4,
+      "GV.4": 4,
+      "GV.5": 3
+    },
+    "IDENTIFY": {
+      "ID.1": 4,
+      "ID.2": 3,
+      "ID.3": 4,
+      "ID.4": 3
+    },
+    "PROTECT": {
+      "PR.1": 4,
+      "PR.2": 3,
+      "PR.3": 4,
+      "PR.4": 4,
+      "PR.5": 3
+    },
+    "DETECT": {
+      "DE.1": 4,
+      "DE.2": 3,
+      "DE.3": 3,
+      "DE.4": 3
+    },
+    "RESPOND": {
+      "RS.1": 4,
+      "RS.2": 4,
+      "RS.3": 4,
+      "RS.4": 3,
+      "RS.5": 3
+    },
+    "RECOVER": {
+      "RC.1": 4,
+      "RC.2": 3,
+      "RC.3": 3,
+      "RC.4": 3
+    }
+  }
+}

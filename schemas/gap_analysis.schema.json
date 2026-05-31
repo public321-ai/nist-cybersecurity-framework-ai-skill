@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Gap Analysis",
+  "type": "object",
+  "properties": {
+    "version": { "type": "string", "default": "1.0.0" },
+    "organization": { "type": "string" },
+    "assessment_date": { "type": "string", "format": "date" },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "gap_id": { "type": "string" },
+          "csf_function": { "type": "string" },
+          "csf_category": { "type": "string" },
+          "current_maturity": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "target_maturity": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "gap": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "priority": { "type": "string", "enum": ["Low", "Medium", "High", "Critical"] },
+          "finding": { "type": "string" },
+          "recommendation": { "type": "string" },
+          "owner": { "type": "string" },
+          "target_date": { "type": "string", "format": "date" }
+        },
+        "required": ["gap_id", "csf_function", "csf_category", "current_maturity", "target_maturity", "gap", "priority", "finding", "recommendation", "owner"]
+      }
+    }
+  },
+  "required": ["version", "organization", "assessment_date", "gaps"]
+}

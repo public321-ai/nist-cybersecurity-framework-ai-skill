@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CSF 2.0 Profile",
+  "type": "object",
+  "properties": {
+    "profile_name": { "type": "string" },
+    "version": { "type": "string", "default": "2.0" },
+    "organization": { "type": "string" },
+    "date": { "type": "string", "format": "date" },
+    "profile_type": { "type": "string", "enum": ["Current", "Target"] },
+    "functions": {
+      "type": "object",
+      "properties": {
+        "GOVERN": {
+          "type": "object",
+          "properties": {
+            "GV.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "GV.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "GV.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "GV.4": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "GV.5": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "IDENTIFY": {
+          "type": "object",
+          "properties": {
+            "ID.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "ID.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "ID.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "ID.4": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "PROTECT": {
+          "type": "object",
+          "properties": {
+            "PR.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "PR.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "PR.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "PR.4": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "PR.5": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "DETECT": {
+          "type": "object",
+          "properties": {
+            "DE.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "DE.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "DE.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "DE.4": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "RESPOND": {
+          "type": "object",
+          "properties": {
+            "RS.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RS.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RS.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RS.4": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RS.5": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "RECOVER": {
+          "type": "object",
+          "properties": {
+            "RC.1": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RC.2": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RC.3": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "RC.4": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        }
+      }
+    }
+  },
+  "required": ["profile_name", "organization", "date", "profile_type", "functions"]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Risk Register",
+  "type": "object",
+  "properties": {
+    "version": { "type": "string", "default": "1.0.0" },
+    "organization": { "type": "string" },
+    "assessment_date": { "type": "string", "format": "date" },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "risk_id": { "type": "string" },
+          "description": { "type": "string" },
+          "csf_function": { "type": "string", "enum": ["GOVERN", "IDENTIFY", "PROTECT", "DETECT", "RESPOND", "RECOVER"] },
+          "csf_category": { "type": "string" },
+          "threat": { "type": "string" },
+          "vulnerability": { "type": "string" },
+          "likelihood": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "impact": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "risk_score": { "type": "integer", "minimum": 1, "maximum": 25 },
+          "risk_level": { "type": "string", "enum": ["Low", "Medium", "High", "Critical"] },
+          "owner": { "type": "string" },
+          "mitigation_status": { "type": "string", "enum": ["Open", "In Progress", "Mitigated", "Accepted", "Transferred"] },
+          "target_date": { "type": "string", "format": "date" },
+          "residual_risk": { "type": "integer", "minimum": 1, "maximum": 25 }
+        },
+        "required": ["risk_id", "description", "likelihood", "impact", "risk_score", "risk_level", "owner"]
+      }
+    }
+  },
+  "required": ["version", "organization", "assessment_date", "risks"]
+}

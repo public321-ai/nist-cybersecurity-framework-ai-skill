@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Incident Report",
+  "type": "object",
+  "properties": {
+    "incident_id": { "type": "string" },
+    "title": { "type": "string" },
+    "severity": { "type": "string", "enum": ["P1 Critical", "P2 High", "P3 Medium", "P4 Low"] },
+    "status": { "type": "string", "enum": ["Open", "In Progress", "Contained", "Resolved", "Closed"] },
+    "detection_time": { "type": "string", "format": "date-time" },
+    "resolution_time": { "type": "string", "format": "date-time" },
+    "csf_function": { "type": "string", "enum": ["DETECT", "RESPOND", "RECOVER"] },
+    "description": { "type": "string" },
+    "impact": { "type": "string" },
+    "root_cause": { "type": "string" },
+    "actions_taken": { "type": "array", "items": { "type": "string" } },
+    "lessons_learned": { "type": "array", "items": { "type": "string" } },
+    "owner": { "type": "string" },
+    "reported_by": { "type": "string" }
+  },
+  "required": ["incident_id", "title", "severity", "status", "detection_time", "description", "owner"]
+}

@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "organization": "Example Corp",
+  "assessment_date": "2024-06-01",
+  "risks": [
+    {
+      "risk_id": "R001",
+      "description": "No MFA on privileged accounts",
+      "csf_function": "PROTECT",
+      "csf_category": "PR.1",
+      "threat": "Credential theft",
+      "vulnerability": "Weak authentication",
+      "likelihood": 4,
+      "impact": 5,
+      "risk_score": 20,
+      "risk_level": "Critical",
+      "owner": "IAM Team",
+      "mitigation_status": "In Progress",
+      "target_date": "2024-09-01",
+      "residual_risk": 6
+    },
+    {
+      "risk_id": "R002",
+      "description": "Unpatched web servers",
+      "csf_function": "PROTECT",
+      "csf_category": "PR.4",
+      "threat": "Exploitation of known vulnerability",
+      "vulnerability": "Missing patches",
+      "likelihood": 3,
+      "impact": 4,
+      "risk_score": 12,
+      "risk_level": "Medium",
+      "owner": "Infrastructure Team",
+      "mitigation_status": "Open",
+      "target_date": "2024-08-15",
+      "residual_risk": 12
+    },
+    {
+      "risk_id": "R003",
+      "description": "No SIEM for log correlation",
+      "csf_function": "DETECT",
+      "csf_category": "DE.1",
+      "threat": "Undetected intrusion",
+      "vulnerability": "Insufficient monitoring",
+      "likelihood": 3,
+      "impact": 4,
+      "risk_score": 12,
+      "risk_level": "Medium",
+      "owner": "SOC Team",
+      "mitigation_status": "Open",
+      "target_date": "2024-12-01",
+      "residual_risk": 12
+    }
+  ]
+}
